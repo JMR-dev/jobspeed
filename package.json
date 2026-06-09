@@ -38,9 +38,9 @@
     "jsdom": "^27.0.1",
     "prettier": "^3.3.2",
     "typescript": "^5.5.3",
-    "vite": "^7.1.10",
+    "vite": "^7.3.2",
     "vite-plugin-web-extension": "^4.1.6",
-    "vitest": "^3.2.4"
+    "vitest": "^3.2.6"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
